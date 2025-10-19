@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/black"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:textColor="@color/white"
+            android:inputType="numberDecimal"
+            android:id="@+id/edittxt"></EditText>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            >
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/brac1"
+                android:text="("
+                android:layout_marginRight="5dp"
+                android:layout_marginLeft="5dp"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_marginRight="5dp"
+                android:layout_height="60dp"
+                android:id="@+id/brac2"
+                android:gravity="center"
+                android:backgroundTint="#2d2d2d"
+                android:text=")"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/mc"
+                android:gravity="center"
+                android:text="mc"
+                android:backgroundTint="#2d2d2d"
+                android:layout_marginRight="5dp"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/mpos"
+                android:layout_marginRight="5dp"
+                android:text="m+"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/mneg"
+                android:layout_marginRight="5dp"
+                android:text="m-"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/mr"
+                android:text="mr"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:layout_marginRight="5dp"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/ac"
+                android:text="AC"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/sign"
+                android:text="+/-"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/prcnt"
+                android:text="%"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/div"
+                android:text="÷"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#FFA500"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            >
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/second"
+                android:text="2ⁿᵈ"
+                android:layout_marginRight="5dp"
+                android:layout_marginLeft="5dp"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_marginRight="5dp"
+                android:layout_height="60dp"
+                android:id="@+id/xpower2"
+                android:gravity="center"
+                android:backgroundTint="#2d2d2d"
+                android:text="x²"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/xpower3"
+                android:gravity="center"
+                android:text="x³"
+                android:backgroundTint="#2d2d2d"
+                android:layout_marginRight="5dp"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/xpowery"
+                android:layout_marginRight="5dp"
+                android:text="xʸ"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/epowerx"
+                android:layout_marginRight="5dp"
+                android:text="eˣ"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/tenpowerx"
+                android:text="10ˣ"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:layout_marginRight="5dp"
+                android:textSize="12sp"
+                app:cornerRadius="30dp" />
+
+
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/seven"
+                android:text="7"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/eight"
+                android:text="8"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/nine"
+                android:text="9"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/mul"
+                android:text="x"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#FFA500"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            >
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/xdiv"
+                android:text="1/x"
+                android:layout_marginRight="5dp"
+                android:layout_marginLeft="5dp"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_marginRight="5dp"
+                android:layout_height="60dp"
+                android:id="@+id/xroot"
+                android:gravity="center"
+                android:backgroundTint="#2d2d2d"
+                android:text="²√x"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/xroot3"
+                android:gravity="center"
+                android:text="³√x"
+                android:backgroundTint="#2d2d2d"
+                android:layout_marginRight="5dp"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/xrooty"
+                android:layout_marginRight="5dp"
+                android:text="ʸ√x"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/log"
+                android:layout_marginRight="5dp"
+                android:text="ln"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/log10"
+                android:text="log₁₀"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:layout_marginRight="5dp"
+                android:textSize="12sp"
+                app:cornerRadius="30dp" />
+
+
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/four"
+                android:text="4"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/five"
+                android:text="5"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/six"
+                android:text="6"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/sub"
+                android:text="-"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#FFA500"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            >
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/xexpal"
+                android:text="x!"
+                android:layout_marginRight="5dp"
+                android:layout_marginLeft="5dp"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_marginRight="5dp"
+                android:layout_height="60dp"
+                android:id="@+id/sin"
+                android:gravity="center"
+                android:backgroundTint="#2d2d2d"
+                android:text="sin"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/cos"
+                android:gravity="center"
+                android:text="cos"
+                android:backgroundTint="#2d2d2d"
+                android:layout_marginRight="5dp"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/tan"
+                android:layout_marginRight="5dp"
+                android:text="tan"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/e"
+                android:layout_marginRight="5dp"
+                android:text="e"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/EE"
+                android:text="EE"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:layout_marginRight="5dp"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/one"
+                android:text="1"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/two"
+                android:text="2"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/three"
+                android:text="3"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/add"
+                android:text="+"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#FFA500"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            >
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/rand"
+                android:text="Rand"
+                android:layout_marginRight="5dp"
+                android:layout_marginLeft="5dp"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_marginRight="5dp"
+                android:layout_height="60dp"
+                android:id="@+id/sinh"
+                android:gravity="center"
+                android:backgroundTint="#2d2d2d"
+                android:text="sinh"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/cosh"
+                android:gravity="center"
+                android:text="cosh"
+                android:backgroundTint="#2d2d2d"
+                android:layout_marginRight="5dp"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/tanh"
+                android:layout_marginRight="5dp"
+                android:text="tanh"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/pi"
+                android:layout_marginRight="5dp"
+                android:text="π"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:cornerRadius="30dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:id="@+id/rad"
+                android:text="Rad"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2d2d2d"
+                android:gravity="center"
+                android:layout_marginRight="5dp"
+                android:textSize="14sp"
+                app:cornerRadius="30dp" />
+
+
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/backspace"
+                android:text="⌫"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/zero"
+                android:text="0"
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/dot"
+                android:text="."
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#808080"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:id="@+id/equalto"
+                android:text="="
+                android:layout_marginRight="5dp"
+                android:backgroundTint="#FFA500"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                app:cornerRadius="40dp" />
+
+
+
+        </LinearLayout>
+
+
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
